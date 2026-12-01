@@ -197,6 +197,8 @@ window.VANTLEDGER = {
       "faq.6.a": "Yes, in Safari, added to the home screen. Keep backups, because iPhones can clear browser data that goes unused.",
       "faq.7.q": "What is not included?",
       "faq.7.a": "A Play Store app, automatic messages, online payments, member logins, syncing across phones, and the cost of a custom domain.",
+      "faq.8.q": "Can you add something just for my gym?",
+      "faq.8.a": "Often, yes. Your gym's name, plans, fees and reminder wording are set up as part of the price. Small extras that work on your phone are priced separately and agreed in writing before any work starts. If something isn't possible, I'll tell you so.",
 
       "end.l1": "CLOSE", "end.l2": "THE", "end.l3": "REGISTER.",
       "end.sub": "Set up on your phone, in person.",
@@ -343,6 +345,8 @@ window.VANTLEDGER = {
       "faq.6.a": "Ji haan, Safari mein, home screen par add karke. Backup zaroor rakhiye, kyunki istemaal na ho to iPhone browser ka data mita sakta hai.",
       "faq.7.q": "Kya shaamil nahi hai?",
       "faq.7.a": "Play Store app, automatic messages, online payments, members ka login, alag-alag phones ke beech sync, aur custom domain ka kharcha.",
+      "faq.8.q": "Kya mere gym ke hisaab se kuch alag ban sakta hai?",
+      "faq.8.a": "Aksar, haan. Gym ka naam, plans, fees aur reminder ke shabd isi keemat mein set hote hain. Jo chhote extra aapke phone par hi chal sakein, unki keemat alag hai, aur kaam shuru hone se pehle likh kar tay hoti hai. Jo mumkin nahi, woh saaf bata diya jaayega.",
 
       "end.l1": "REGISTER", "end.l2": "BAND", "end.l3": "KIJIYE.",
       "end.sub": "Aapke phone par, aapke saamne set.",
